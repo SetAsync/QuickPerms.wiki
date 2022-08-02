@@ -11,4 +11,4 @@ EG:
 QuickPerms(game.Players.Alexplazz, "All", Permissions)
 ```
 You will need to learn the last two arguments and how to use them:
-QuickPerms([Player](https://create.roblox.com/docs/reference/engine/classes/Player), PermissionCheckTypes, PermissionList)
+QuickPerms([Player](https://create.roblox.com/docs/reference/engine/classes/Player), [PermissionCheckTypes](https://github.com/SetAsync/QuickPerms/wiki/PermissionList), [PermissionList](https://github.com/SetAsync/QuickPerms/wiki/PermissionList))
